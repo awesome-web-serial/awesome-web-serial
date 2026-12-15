@@ -48,6 +48,8 @@ Awesome resources for serial communication using the browser. Includes these ver
 - [modbus-webui](https://anttikotajarvi.github.io/modbus-webui/) - Single file Modbus master web app for interfacing with modbus devices with advanced UX features.
 - [polluSensWeb](https://github.com/WeSpeakEnglish/polluSensWeb) - Lightweight web-based serial interface and charting tool for visualizing and logging data from UART sensors (PM2.5, VOC, etc). JSON configurable, many sensors already in default JSON. 
 
+- [OpenSCQ30 Web](https://github.com/shunichi19990314-oss/openscq30-web) - Configure Soundcore P30i earbuds from the browser; Bluetooth Classic RFCOMM over Web Serial, with a [live demo](https://shunichi19990314-oss.github.io/openscq30-web/). No install or backend.
+
 ## Compatible Devices
 
 - [BBC micro:bit](https://microbit.org/) - Educational microcontroller with tonnes of peripherals and lots of kid-friendly programming tools and projects, many based in the browser.
