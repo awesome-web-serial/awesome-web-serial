@@ -22,6 +22,7 @@ Awesome resources for serial communication using the browser. Includes these ver
 - [MDN Official Documentation](https://developer.mozilla.org/en-US/docs/Web/API/Web_Serial_API) - includes a deep dive into the API, example code, browser support, and other helpful links.
 - [Google Codelab Getting Started with Web Serial](https://codelabs.developers.google.com/codelabs/web-serial#0) - Easy to follow starter project for use with the BBC micro:bit.
 - [web.dev tutorial](https://web.dev/serial/) - goes into detail about various aspects of the API, includes details about signals and streams.
+- [Web Serial API in practice: talking MSP to Betaflight](https://aveoni.com/blog/web-serial-api-betaflight-msp/index.html) - Talking to a Betaflight flight controller from a web page over Web Serial, with code for MSP framing and for replies that arrive split across reads.
 
 ## Demos
 
